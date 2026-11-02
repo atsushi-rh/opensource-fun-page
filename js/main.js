@@ -1,5 +1,12 @@
 function handleSlideScroll(message){
-    document.getElementById("scrolling-message").textContent = message;
+    const element = document.getElementById("scrolling-message");
+
+    element.textContent = message;
+
+    // アニメーションを再スタート
+    element.style.animation = "none";
+    element.offsetHeight;
+    element.style.animation = "scrolling 12s linear infinite";
 }
 
 window.onload = function () {
