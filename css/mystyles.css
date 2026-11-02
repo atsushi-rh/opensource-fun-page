@@ -1,4 +1,5 @@
 #scrolling-message {
+    display: inline-block;
     white-space: nowrap;
     animation: scrolling  20s linear infinite;
     font-size: 50px;
