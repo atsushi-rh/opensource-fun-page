@@ -12,10 +12,10 @@
 }
 
 @keyframes scrolling {
-    0% {
+    from {
         transform: translateX(100vw);
     }
-    100% {
+    to {
         transform: translateX(-100%);
     }
 }
