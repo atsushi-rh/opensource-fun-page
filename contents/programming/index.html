@@ -3,52 +3,97 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../../css/mystyles.css" />
-    <title>Programming Pages</title>
+
+    <title>Programming Pages | Atsushi's Open Source Lab</title>
+
+    <link rel="stylesheet" href="../../css/mystyles.css">
+    <script src="../../js/main.js" defer></script>
 </head>
+
 <body class="programming_pages">
+
     <header>
-    <h1>
-        オープンソースファンページ <br>
-        のプログラミングを主に個人的な備忘録。
-    </h1>
-    <div>
-        <a href="../../index.html">Top Page</a>
-    </div>
-    <div>
-        Linux , FreeBSD Internals Memo....
-    </div>
-    <div>
-        Kernel
-    </div>
-    <div>
-        Network
-    </div>
-    <div>
-        Computer Architecture, Computer Science Memos....
-    </div>
+        <h1>
+            Atsushi's Open Source Fun Pages<br>
+            Programming Pages !!
+        </h1>
+        <p>プログラミングとコンピュータサイエンスの個人的な備忘録</p>
     </header>
-    <main>
-        <article>
-            <p>
-                俺のパソコンとの出会いは、中学3年のときに、aiwa製の一体型パソコン(PC-MT433)だった。<br>
-                スペックはintel 486sx33MHz, 8MB , HDD 273MB... <br>
-                Windows 3.1だった。高校に進学して、Windows 95 アップグレード版を購入。アップグレードするが、
-                Windows 95を動かすだけで、いっぱいいっぱいだった。このパソコンの性能が低すぎるのと、金もなかったので、開発ツールを
-                そろえることができず、このパソコンを活用することもなかった。<br>
-                俺は、ゲーム機の魅力に取りつかれていったゲーマーだったが、高校の時に将来はプログラマと決めていたが、勉強しようとはしなかった。
-                俺の周りにプログラミングを知った人、情報もなかったし、ましてやMS-DOSに登載されていたQBasicもヘルプのサンプルコードを実行しながら
-                やってみることもあったが、根気が続かなかったのと、QBasicのプログラミングの本がなかったこともあり、馬鹿らしくなって学習をやめてしまった経歴です。
-                <br>
-                
-                
-            </p>
-        </article>
-    </main>
-    <div class="footer">
-        <footer>
-          <small>&copy; 2024 Atsushi Hasumoto</small>
-        </footer>
+
+    <div class="scrollback">
+        <p id="scrolling-message"></p>
     </div>
+
+    <!-- Navigation -->
+    <nav class="divnavi backnavicolor">
+        <div><strong>Technical Areas</strong></div>
+        <div><a href="../freebsd/index.html">FreeBSD</a></div>
+        <div><a href="../linux/index.html">Linux</a></div>
+        <div><a href="../programming/index.html">Programming</a></div>
+        <div><a href="../testing/index.html">Software Testing</a></div>
+        <div><a href="../projects/index.html">Projects</a></div>
+        <div><a href="../about/index.html">About</a></div>
+    </nav>
+
+    <main>
+
+        <section>
+            <h2>Programming Languages</h2>
+
+            <p>
+                プログラミング言語の文法、標準ライブラリ、
+                オブジェクト指向、アプリケーション開発などを扱います。
+            </p>
+
+            <ul>
+                <li>C / C++ Programming</li>
+                <li>Java Programming</li>
+                <li>PHP Web Development</li>
+                <li>JavaScript</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Computer Science</h2>
+
+            <p>
+                プログラムやコンピュータの基本的な仕組みについて学習します。
+            </p>
+
+            <ul>
+                <li>Data Structures</li>
+                <li>Algorithms</li>
+                <li>Computer Architecture</li>
+                <li>Operating Systems</li>
+                <li>Programming Paradigms</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Systems and Networks</h2>
+
+            <p>
+                Unix/Linuxの内部構造、システムプログラミング、
+                ネットワーク技術について記録します。
+            </p>
+
+            <ul>
+                <li>Linux / FreeBSD Internals</li>
+                <li>Kernel Architecture</li>
+                <li>System Programming</li>
+                <li>Network Programming</li>
+                <li>TCP/IP and Network Protocols</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            <a href="../../index.html">Top Pageへ戻る</a>
+        </p>
+        <small>&copy; 2026 Atsushi Hasumoto</small>
+    </footer>
+
 </body>
 </html>

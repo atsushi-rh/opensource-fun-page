@@ -1,14 +1,24 @@
-function handleSlideScroll(message){
+
+function handleSlideScroll(message) {
     const element = document.getElementById("scrolling-message");
+
+    if (!element) {
+        return;
+    }
 
     element.textContent = message;
 
     // アニメーションを再スタート
     element.style.animation = "none";
-    element.offsetHeight;
+    void element.offsetHeight;
     element.style.animation = "scrolling 12s linear infinite";
 }
 
-window.onload = function () {
-    handleSlideScroll("Atsushi Hasumoto（蓮本 篤志） のオープンソースファンページの個人的な備忘録です。");
-}
+// HTMLの読み込み完了後に実行
+document.addEventListener("DOMContentLoaded", function () {
+
+    handleSlideScroll(
+        "Atsushi Hasumoto（蓮本 篤志）のオープンソースファンページの個人的な備忘録です。"
+    );
+
+});

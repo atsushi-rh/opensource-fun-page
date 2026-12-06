@@ -1,29 +1,106 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ja">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FreeBSD Pages</title>
+
+    <title>FreeBSD Pages | Atsushi's Open Source Lab</title>
+
     <link rel="stylesheet" href="../../css/mystyles.css">
+    <script src="../../js/main.js" defer></script>
 </head>
+
 <body class="freebsddaemon">
-    <h1>
-        OpenSource Fun Page's <br>
-        FreeBSD Pages !!
-    </h1>
+
+    <header>
+        <h1>
+            Atsushi's Open Source Fun Pages<br>
+            FreeBSD Pages !!
+        </h1>
+        <p>FreeBSDを中心としたUnixシステムの学習・技術メモ</p>
+    </header>
+
+    <div class="scrollback">
+        <p id="scrolling-message"></p>
+    </div>
+
+    <!-- Navigation -->
+  <nav class="divnavi backnavicolor">
     <div>
-        <h3>皆さん、御機嫌いかが？</h3>
+      <strong>Technical Areas</strong>
     </div>
+
     <div>
-        <a href="beginner/index.html">FreeBSD 入門</a>
+      <a href="contents/freebsd/index.html">FreeBSD</a>
     </div>
+
     <div>
-        <a href="../../index.html">Top Page</a>
+      <a href="contents/linux/index.html">Linux</a>
     </div>
-    <div class="footer">
-        <footer>
-          <small>&copy; 2024 Atsushi Hasumoto</small>
-        </footer>
+
+    <div>
+      <a href="contents/programming/index.html">Programming</a>
     </div>
+
+    <div>
+      <a href="contents/testing/index.html">Software Testing</a>
+    </div>
+
+    <div>
+      <a href="contents/projects/index.html">Projects</a>
+    </div>
+
+    <div>
+      <a href="contents/about/index.html">About</a>
+    </div>
+  </nav>
+  
+    <main>
+
+        <section>
+            <h2>FreeBSD Pages</h2>
+            <h3>皆さん、ご機嫌いかが？</h3>
+
+            <p>
+                このページでは、FreeBSDのインストール、設定、
+                システム管理、ソフトウェア開発などについて紹介します。
+            </p>
+        </section>
+
+        <section>
+            <h2>FreeBSD 入門</h2>
+
+            <p>
+                FreeBSDを初めて使う人向けの基本的な情報です。
+            </p>
+
+            <p>
+                <a href="beginner/index.html">FreeBSD 入門ページへ</a>
+            </p>
+        </section>
+
+        <section>
+            <h2>FreeBSD Technical Notes</h2>
+
+            <ul>
+                <li>FreeBSDのインストールと初期設定</li>
+                <li>pkgによるパッケージ管理</li>
+                <li>KDE Plasmaなどのデスクトップ環境</li>
+                <li>シェルとコマンドライン操作</li>
+                <li>C/C++によるプログラミング</li>
+                <li>サーバー構築とネットワーク</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            <a href="../../index.html">Top Pageへ戻る</a>
+        </p>
+        <small>&copy; 2026 Atsushi Hasumoto</small>
+    </footer>
+
 </body>
 </html>

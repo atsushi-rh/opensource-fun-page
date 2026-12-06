@@ -1,68 +1,174 @@
-<html>
+<!DOCTYPE html>
+<html lang="ja">
 <head>
-  <meta name="google-site-verification" content="eskRHt1nI3DOrD9fx8s1BdQ5phh11aHuQ8m0Sk4P4I4" />
+  <meta charset="UTF-8">
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-18X1DK3YWH"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <meta name="google-site-verification"
+        content="eskRHt1nI3DOrD9fx8s1BdQ5phh11aHuQ8m0Sk4P4I4" />
 
-  gtag('config', 'G-18X1DK3YWH');
-</script>
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-18X1DK3YWH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+    gtag('config', 'G-18X1DK3YWH');
+  </script>
 
-  <title>Atsushi Hasumoto(蓮本 篤志)'s OpenSource (オープンソース) Fun Pages!!</title>
-  <meta name="description" content="OpenSource(オープンソース)に関する情報やFreeBSD,Linuxのネタ集を披露するサイト。"/>
+  <title>Atsushi's Open Source Lab | Unix, Linux & Programming</title>
+
+  <meta name="description"
+        content="FreeBSD, Linux, C/C++, Java, PHP and software testing. Personal technical notes, programming projects and open source activities." />
+
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="css/mystyles.css"/>
+
+  <link rel="stylesheet" href="css/mystyles.css">
   <script src="js/main.js" defer></script>
 </head>
+
 <body>
+
+  <!-- Header -->
+  <header class="divnavi2 backcolor">
+    <h1>Atsushi's Open Source Fun Pages</h1>
+
+    <p>
+      Unix / Linux / C / C++ / Java / PHP / Software Testing
+    </p>
+
+    <p>
+      Unix系OS、プログラミング、ソフトウェアテスト、
+      オープンソース技術について研究・学習する個人サイトです。
+    </p>
+
+    <p>
+      This is a personal technical website
+      dedicated to Unix-like operating systems,
+      programming and open source software.
+    </p>
+  </header>
+
+  <!-- Scrolling Message -->
   <div class="scrollback">
-    <div id="scrolling-message">
-      
-    </div>
+    <p id="scrolling-message"></p>
   </div>
-<nav class="divnavi backnavicolor">
-  <div>
+
+  <!-- Navigation -->
+  <nav class="divnavi backnavicolor">
     <div>
-      This site's links...
+      <strong>Technical Areas</strong>
     </div>
+
     <div>
       <a href="contents/freebsd/index.html">FreeBSD</a>
     </div>
+
     <div>
       <a href="contents/linux/index.html">Linux</a>
     </div>
+
     <div>
       <a href="contents/programming/index.html">Programming</a>
     </div>
-  
-    <div>
-      <a href="https://github.com/atsushi-rh/">My GitHub Repository!!</a>
-    </div>
-    <div>
-    <a href="https://devrepo-atsushihasumoto.blogspot.com/">My Japanese Blog!!</a>
-    </div>
-  </div>
-</nav>
-<div class="divnavi2 backcolor">
-<h1>こんにちは！！, Atsushi Hasumoto (蓮本 篤志） Github Pages!!</h1>
-<h2> 私のためのオープンソース文化が好きな趣味に徹したページです。 !!</h2>
-俺自信は、コンピュータ業界での経験皆無で、IT業界、ゲーム業界に就職したかった夢に終わった中年男性です。<br>
-俺自信が、若かりし頃、当時Linuxブームでちょっと触っていたから、今に至る。<br> 
-普段は、FreeBSDを使用して、ネットウォッチャーになっている日々。<br>
-Linuxは、Fedoraを愛用。（Unity、Dockerなどで利用)<br>
-若かりし頃の技術を学習することを念頭に中古本を購入したりして、モチベーションを保っています。 <br>
-スキル次第だけれども、なにかオープンソースでプロジェクトを企画してできればいいかなと思いつつ、現実のスキルに伸び悩んます。 <br>
-正直、いつになるかわからないです。
-</div>
-<div class="footer">
 
-<footer>
-  <small>&copy; 2024 Atsushi Hasumoto</small>
-</footer>
-</div>
+    <div>
+      <a href="contents/testing/index.html">Software Testing</a>
+    </div>
+
+    <div>
+      <a href="contents/projects/index.html">Projects</a>
+    </div>
+
+    <div>
+      <a href="contents/about/index.html">About</a>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="divnavi2 backcolor">
+
+    <section>
+      <h2>About This Site</h2>
+
+      <p>
+        このサイトでは、Unix/Linux環境を中心に、
+        コンピュータ技術やソフトウェア開発について
+        学んだこと、調査したことを記録しています。
+      </p>
+
+      <p>
+        FreeBSDやFedora Linuxを利用しながら、
+        C/C++、Java、PHPなどのプログラミング言語を
+        学習・研究しています。
+      </p>
+    </section>
+
+    <section>
+      <h2>Technical Interests</h2>
+
+      <ul>
+        <li>FreeBSD and Unix-like Operating Systems</li>
+        <li>Linux and Server Technologies</li>
+        <li>C and C++ Programming</li>
+        <li>Java Application Development</li>
+        <li>PHP and Web Application Development</li>
+        <li>Software Testing and Quality Assurance</li>
+        <li>Open Source Software</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Projects and Experiments</h2>
+
+      <p>
+        自作プログラム、技術実験、ソフトウェアテストなど、
+        実際に手を動かして取り組んだ内容を公開していきます。
+      </p>
+
+      <p>
+        <a href="https://github.com/atsushi-rh/">
+          Visit my GitHub repositories
+        </a>
+      </p>
+    </section>
+
+    <section>
+      <h2>Open Source</h2>
+
+      <p>
+        オープンソースソフトウェアの仕組みや開発文化に関心があります。
+        ソースコードの調査、バグ報告、テスト、
+        小規模なプログラム開発などを通じて、
+        技術的な理解を深めていきます。
+      </p>
+    </section>
+
+    <section>
+      <h2>Links</h2>
+
+      <ul>
+        <li>
+          <a href="https://github.com/atsushi-rh/">
+            GitHub
+          </a>
+        </li>
+
+        <li>
+          <a href="https://devrepo-atsushihasumoto.blogspot.com/">
+            Japanese Technical Blog
+          </a>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <small>&copy; 2026 Atsushi Hasumoto</small>
+  </footer>
+
 </body>
 </html>
